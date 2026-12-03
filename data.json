@@ -1,60 +1,60 @@
 {
-  "dateSydney": "2026-12-02",
-  "lastUpdatedSydney": "2026-12-02 18:11",
+  "dateSydney": "2026-12-03",
+  "lastUpdatedSydney": "2026-12-03 19:59",
   "locked": true,
   "quotes": [
     {
       "symbol": "CSL.AX",
-      "percentDay": 0.6,
+      "percentDay": -8.39,
       "price": null,
       "prevClose": null,
       "timeEpoch": null
     },
     {
       "symbol": "BHP.AX",
-      "percentDay": 1.11,
+      "percentDay": 2.03,
       "price": null,
       "prevClose": null,
       "timeEpoch": null
     },
     {
       "symbol": "WBC.AX",
-      "percentDay": 1.02,
+      "percentDay": 1.96,
       "price": null,
       "prevClose": null,
       "timeEpoch": null
     },
     {
       "symbol": "WES.AX",
-      "percentDay": -0.68,
+      "percentDay": -0.13,
       "price": null,
       "prevClose": null,
       "timeEpoch": null
     },
     {
       "symbol": "CBA.AX",
-      "percentDay": 0.91,
+      "percentDay": 1.14,
       "price": null,
       "prevClose": null,
       "timeEpoch": null
     },
     {
       "symbol": "RIO.AX",
-      "percentDay": 1.06,
+      "percentDay": 1.05,
       "price": null,
       "prevClose": null,
       "timeEpoch": null
     },
     {
       "symbol": "MQG.AX",
-      "percentDay": 0.66,
+      "percentDay": 1.89,
       "price": null,
       "prevClose": null,
       "timeEpoch": null
     },
     {
       "symbol": "NAB.AX",
-      "percentDay": 0.83,
+      "percentDay": 3.06,
       "price": null,
       "prevClose": null,
       "timeEpoch": null
