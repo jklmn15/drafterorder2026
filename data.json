@@ -1,7 +1,7 @@
 {
   "dateSydney": "2026-12-31",
-  "lastUpdatedSydney": "2026-12-31 14:42",
-  "locked": false,
+  "lastUpdatedSydney": "2026-12-31 21:37",
+  "locked": true,
   "quotes": [
     {
       "symbol": "CSL.AX",
@@ -19,14 +19,14 @@
     },
     {
       "symbol": "WBC.AX",
-      "percentDay": -2.02,
+      "percentDay": -1.49,
       "price": null,
       "prevClose": null,
       "timeEpoch": null
     },
     {
       "symbol": "WES.AX",
-      "percentDay": -1.71,
+      "percentDay": -1.18,
       "price": null,
       "prevClose": null,
       "timeEpoch": null
